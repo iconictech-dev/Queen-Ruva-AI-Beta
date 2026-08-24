@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://i.postimg.cc/PqdWtvQ5/file-000000009e787243a6fd3ba4aa469378.png" width="140" alt="Queen Ruva AI Logo"/>
+<img src="https://i.postimg.cc/PqdWtvQ5/file-000000009e787243a6fd3ba4aa469378.png" width="140" alt="QUEEN AYANDA AI Logo"/>
 
 <br/>
 
 ```
 ╔═══════════════════════════════════════════════════════════╗
-║         👑  Q U E E N   R U V A   A I  👑                ║
+║         👑  QUEEN   AYANDA   A I  👑                ║
 ║         S M A R T   W H A T S A P P   B O T              ║
 ║    R I C H   F E A T U R E S  ·  F A S T  ·  2 0 2 6    ║
 ╚═══════════════════════════════════════════════════════════╝
@@ -34,7 +34,7 @@
 <br/><br/>
 
 > ### *"The smartest, fastest WhatsApp bot — built with power, built to last."*
-> **Silentbyte Platforms Inc · 🇿🇼 Proudly Zimbabwean · Made by Iconic Tech**
+> **Silentbyte Platforms Inc · 🇿🇼 Proudly Zimbabwean · Made by Iceback Tech**
 
 </div>
 
